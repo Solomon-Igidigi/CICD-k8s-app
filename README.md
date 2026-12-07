@@ -84,8 +84,6 @@ The workflow uses these repository secrets:
 | `DOCKER_USERNAME` | Docker Hub username |
 | `DOCKER_PASSWORD` | Docker Hub access token or password accepted by the login action |
 
-Do not place credentials directly in workflow files or commit them to the repository. Prefer a Docker Hub access token with the minimum required permissions.
-
 The current workflow publishes the image using the `v3` tag:
 
 ```text
@@ -203,13 +201,11 @@ This is a learning project with a deliberately simple application and a hybrid C
 
 Potential next steps:
 
-1. Add automated tests or a workflow validation stage before building the image.
-2. Tag images with the Git commit SHA and optionally maintain a `latest` tag.
-3. Pin third-party GitHub Actions to reviewed versions or commit SHAs.
-4. Add readiness and liveness probes to the Kubernetes Deployment.
-5. Configure resource requests and limits.
-6. Automate deployment to a reachable Kubernetes environment such as a managed cluster, using securely stored credentials and environment protections.
-7. Add a rollback strategy and release approval process.
+1. Tag images with the Git commit SHA and optionally maintain a `latest` tag.
+2. Add readiness and liveness probes to the Kubernetes Deployment.
+3. Configure resource requests and limits.
+4. Automate deployment to a reachable Kubernetes environment such as a managed cluster, using securely stored credentials and environment protections.
+5. Add a rollback strategy and release approval process.
 
 ## Skills demonstrated
 
